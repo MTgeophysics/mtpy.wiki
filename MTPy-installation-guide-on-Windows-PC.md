@@ -1,6 +1,6 @@
 # Guide to install and setup MTPy 
 
-The purpose of this doc is to provide a guidance on how to install MTPy software environment in Windows PC
+The purpose of this doc is to provide a guidance to install MTPy software environment in Windows PC
 
 MTPy package can run in any Python2.7 as a long as suitable dependency packages are installed.
 However, we recommend the following:
@@ -19,11 +19,11 @@ All you need is enough free disk space, at least 5 GB.
 ## Preparation
 1.  create a directory/folder named mtpywin on C-drive
 1.  download anaconda2 python from continuum website: https://www.anaconda.com/download/
-1.  download git-bash installer from: https://gitforwindows.org/
+1.  download git-bash installer from: https://gitforwindows.org/  or  https://git-scm.com/downloads 
 
 
 
-## Installation:
+## Install Git bash
 
 run the Git installer to go through the installation process, use mostly default option, but customized option below:
 
@@ -33,7 +33,7 @@ run the Git installer to go through the installation process, use mostly default
 
 ![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup3.png)
 
-### Quick Testing:  
+### Testing git bash:  
 
 click the executable c:/mtpywin/Git/git-bash.exe   
 (Alternatively click its desktop shortcut if created.)
@@ -42,10 +42,12 @@ enter command
 
 git --version
 
-should match what you installed.
+This should show what you installed.
 do not be confused with older versions that might have been installed before.
-you can now configure you git bash terminal's look-and-feel through the option manual.
 
+you can now configure you git bash terminal's look-and-feel through the manual option. An example is shown below:
+
+![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-terminal-example1.png)
 
 ## Install anaconda python
 
@@ -91,9 +93,13 @@ git clone https://github.com/MTgeophysics/mtpy.git
 
 cd mtpy
 
-### install dependency packages
+### run script to install dependency packages  [https proxy may be required to configure in .condarc file)
 
 bin/install_required_packages.bash
+
+###  override your existing matplotlibrc file  to make matplotlib works
+
+cp doc/config/matplotlibrc  /c/mtpywin/anaconda2/etc/
 
 ### Testing the installation
 
