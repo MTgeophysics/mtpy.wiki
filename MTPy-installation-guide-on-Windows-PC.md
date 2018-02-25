@@ -52,6 +52,7 @@ append the following lines to your bash.bashrc file
 > PACK_ROOT=/c/mtpywin  # change this according to where you install /d/mtpywin
 
 > export PATH=$PACK_ROOT/anaconda2:$PACK_ROOT/anaconda2/Scripts:$PACK_ROOT/anaconda2/Library/bin:$PATH
+
 > export MATPLOTLIBRC=$PACK_ROOT/anaconda2/etc/
 
 > export PYTHONPATH=$PACK_ROOT/mtpy
@@ -60,7 +61,6 @@ append the following lines to your bash.bashrc file
 > eval "cd $PACK_ROOT"
 
 
-######################### Final step: Install mtpy, git clone and testing.
 
 Once the above steps are tested successful, you are ready to get mtpy and test run it.
 
@@ -71,5 +71,7 @@ cd /c/mtpywin
 git clone https://github.com/MTgeophysics/mtpy.git
 
 cd mtpy
+
+bin/install_required_packages.bash
 
 bin/check_mtpy_env.bash
