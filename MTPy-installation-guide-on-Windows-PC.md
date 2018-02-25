@@ -1,3 +1,66 @@
 # Guide to install and setup MTPy 
 
-The purpose of this doc is to provide a guidance on how to install MTPy dependencies software environment in Windows PC
+The purpose of this doc is to provide a guidance on how to install MTPy software environment in Windows PC
+
+MTPy package can run in any Python2.7 as a long as suitable dependency packages are installed.
+However, we recommend the following:
+* use anaconda Python2 distribution, which is freely available.  
+* use git-bash for Windows PC, as it is very much like Linux bash, and much easier to use than windows command.
+* install all necessary software into one directory, let's called it C:/mtpywin,
+so that it would NOT interfere with other software installations on your PC.
+
+ A standard user can install these software packages. No administration privilege is required.
+
+It is advised that the software be installed in C-drive for IO performance, 
+even though you can choose to install into an external drive, such as USB.
+All you need is enough free disk space, at least 5 GB.
+(If older versions of anaconda installed, consider to remove them to free up disk space)
+
+## Preparation
+1.  create a directory/folder named mtpywin on C-drive
+1.  download anaconda2 python from continuum website: https://www.anaconda.com/download/
+1.  download git-bash installer from: https://gitforwindows.org/
+
+
+
+## Installation:
+
+run the Git installer to go through the installation process, with some decustomised option below:
+
+Quick Testing:  
+click the executable c:/mtpywin/Git/git-bash.exe   
+(Alternatively click its desktop shortcut if created.)
+
+enter command
+git --version
+should match what you installed.
+do not be confused with older versions that might have been installed before.
+you can now configure you git bash terminal's look-and-feel through the option manual.
+
+
+
+Click to run the Anaconda2 installer 
+(This may take a while, more than 10 minutes to complete. Go for a coffee, or wait patiently until it finished successfully.)
+
+
+## Configuration
+
+modify C:/mtpywin/Git/etc/bash.bashrc
+
+
+
+
+## Testings:
+
+spyder 
+
+
+######################### Final step: Intstall mtpy, git clone and testing.
+
+Once the above steps are tested successful, you are ready to get mtpy and test run it.
+
+open a git-bash
+
+cd /c/mtpywin
+
+git clone https://github.com/MTgeophysics/mtpy.git
