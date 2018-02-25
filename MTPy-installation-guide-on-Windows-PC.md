@@ -57,21 +57,19 @@ append the following lines to your bash.bashrc file
 > export PYTHONPATH=$PACK_ROOT/mtpy
 > export GDAL_DATA=$PACK_ROOT/anaconda2/Library/share/gdal
 
-
 > eval "cd $PACK_ROOT"
 
 
-## Testings:
-
-spyder 
-
-
-######################### Final step: Intstall mtpy, git clone and testing.
+######################### Final step: Install mtpy, git clone and testing.
 
 Once the above steps are tested successful, you are ready to get mtpy and test run it.
 
-open a git-bash
+open a terminal git-bash
 
 cd /c/mtpywin
 
 git clone https://github.com/MTgeophysics/mtpy.git
+
+cd mtpy
+
+bin/check_mtpy_env.bash
