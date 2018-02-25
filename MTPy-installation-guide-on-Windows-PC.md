@@ -25,23 +25,41 @@ All you need is enough free disk space, at least 5 GB.
 
 ## Installation:
 
-run the Git installer to go through the installation process, with some decustomised option below:
+run the Git installer to go through the installation process, use mostly default option, but customized option below:
 
-Quick Testing:  
+![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup1.png)
+
+![git bash setup 2](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup2.png)
+
+![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup3.png)
+
+### Quick Testing:  
+
 click the executable c:/mtpywin/Git/git-bash.exe   
 (Alternatively click its desktop shortcut if created.)
 
 enter command
+
 git --version
+
 should match what you installed.
 do not be confused with older versions that might have been installed before.
 you can now configure you git bash terminal's look-and-feel through the option manual.
 
 
+## Install anaconda python
 
 Click to run the Anaconda2 installer 
+
 (This may take a while, more than 10 minutes to complete. Go for a coffee, or wait patiently until it finished successfully.)
 
+use mostly default option, but customized option below:
+
+![set up anaconda 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/anaconda2-setup1.png)
+
+![set up anaconda 2](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/anaconda2-setup2.png)
+
+![set up anaconda 3](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/anaconda2-setup3.png)
 
 ## Configuration
 
@@ -56,6 +74,7 @@ append the following lines to your bash.bashrc file
 > export MATPLOTLIBRC=$PACK_ROOT/anaconda2/etc/
 
 > export PYTHONPATH=$PACK_ROOT/mtpy
+
 > export GDAL_DATA=$PACK_ROOT/anaconda2/Library/share/gdal
 
 > eval "cd $PACK_ROOT"
@@ -72,6 +91,10 @@ git clone https://github.com/MTgeophysics/mtpy.git
 
 cd mtpy
 
+### install dependency packages
+
 bin/install_required_packages.bash
+
+### Testing the installation
 
 bin/check_mtpy_env.bash
