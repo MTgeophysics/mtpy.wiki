@@ -45,9 +45,20 @@ Click to run the Anaconda2 installer
 
 ## Configuration
 
-modify C:/mtpywin/Git/etc/bash.bashrc
+modify the file  C:/mtpywin/Git/etc/bash.bashrc
+
+append the following lines to your bash.bashrc file
+
+> PACK_ROOT=/c/mtpywin  # change this according to where you install /d/mtpywin
+
+> export PATH=$PACK_ROOT/anaconda2:$PACK_ROOT/anaconda2/Scripts:$PACK_ROOT/anaconda2/Library/bin:$PATH
+> export MATPLOTLIBRC=$PACK_ROOT/anaconda2/etc/
+
+> export PYTHONPATH=$PACK_ROOT/mtpy
+> export GDAL_DATA=$PACK_ROOT/anaconda2/Library/share/gdal
 
 
+> eval "cd $PACK_ROOT"
 
 
 ## Testings:
