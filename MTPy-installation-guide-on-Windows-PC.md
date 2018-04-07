@@ -27,11 +27,11 @@ All you need is enough free disk space, at least 5 GB.
 
 run the Git installer to go through the installation process, use mostly default option, but customized option below:
 
-![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup1.png)
+![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-setup1.png)
 
-![git bash setup 2](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup2.png)
+![git bash setup 2](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-setup2.png)
 
-![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-setup3.png)
+![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-setup3.png)
 
 ### Testing git bash:  
 
@@ -47,7 +47,7 @@ do not be confused with older versions that might have been installed before.
 
 you can now configure you git bash terminal's look-and-feel through the manual option. An example is shown below:
 
-![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/git-bash-terminal-example1.png)
+![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-terminal-example1.png)
 
 ## Install anaconda python
 
@@ -57,11 +57,11 @@ Click to run the Anaconda2 installer
 
 use mostly default option, but customized option below:
 
-![set up anaconda 1](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/anaconda2-setup1.png)
+![set up anaconda 1](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/anaconda2-setup1.png)
 
-![set up anaconda 2](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/anaconda2-setup2.png)
+![set up anaconda 2](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/anaconda2-setup2.png)
 
-![set up anaconda 3](https://github.com/MTgeophysics/mtpy/blob/develop/doc/images/anaconda2-setup3.png)
+![set up anaconda 3](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/anaconda2-setup3.png)
 
 ## Configuration
 
