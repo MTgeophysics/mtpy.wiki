@@ -94,7 +94,7 @@ git clone https://github.com/MTgeophysics/mtpy.git
 cd mtpy
 
 ### run script to install dependency packages  
-[If hit network connection issue, you may need to configure https_proxy in  the file $HOME/.condarc )
+If network connection has issue, you may need to configure https_proxy in  the file $HOME/.condarc
 
 bin/install_required_packages.bash
 
