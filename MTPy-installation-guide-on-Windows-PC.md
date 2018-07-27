@@ -45,7 +45,7 @@ git --version
 This should show what you installed.
 do not be confused with older versions that might have been installed before.
 
-you can now configure you git bash terminal's look-and-feel through the manual option. An example is shown below:
+Optionally, you can now configure you git bash terminal's look-and-feel through the manual option. See the example terminal look and feel below:
 
 ![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-terminal-example1.png)
 
@@ -93,11 +93,12 @@ git clone https://github.com/MTgeophysics/mtpy.git
 
 cd mtpy
 
-### run script to install dependency packages  [https proxy may be required to configure in .condarc file)
+### run script to install dependency packages  
+[If hit network connection issue, you may need to configure https_proxy in  the file $HOME/.condarc )
 
 bin/install_required_packages.bash
 
-###  override your existing matplotlibrc file  to make matplotlib works
+###  Optional step: override your existing matplotlibrc file  to make matplotlib works
 
 cp doc/config/matplotlibrc  /c/mtpywin/anaconda2/etc/
 
