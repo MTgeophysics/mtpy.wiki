@@ -1,6 +1,7 @@
 # Welcome to the MTPY wiki!
 
-Please see the sidebar at right, and click the hyper links to access more info
+Please see the sidebar at right, and click the hyper links to access more wiki pages 
+
 
 ### You can clone this wiki to local PC
 
