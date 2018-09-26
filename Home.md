@@ -1,11 +1,16 @@
 # Welcome to the MTPY wiki!
 
 
-you can clone this to local PC
+## You can clone this wiki to local PC
 
 git clone https://github.com/MTgeophysics/mtpy.wiki.git
 
-## some references on how to write wiki pages
+OR
+
+git clone git@github.com:MTgeophysics/mtpy.wiki.git
+
+
+## Some references on how to write wiki pages
 
 https://guides.github.com/features/wikis/
 
