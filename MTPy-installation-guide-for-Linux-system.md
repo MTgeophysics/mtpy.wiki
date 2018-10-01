@@ -17,7 +17,7 @@ Note: In the workshop, we plan to provide an Oracle Virtual Appliance (Ubuntu180
 ## How to install Anaconda Python on Linux
 
 
-The instruction is tested on Ubuntu Linux Version-18.04, and should be similar in other flavours of Linux systems. (As mentioned above, no admin privilege is required)
+The instruction below has been tested on Ubuntu Linux Version-18.04, and should work similarly in other types of Linux system. (As mentioned above, no admin privilege is required)
 
 
 ### 1) obtain the installation package by [download](https://www.anaconda.com/download/#linux) 
@@ -51,7 +51,7 @@ OR
 
 > Thank you for installing Anaconda2!
 
-> ===========================================================================
+> ========================================
 > Do you wish to proceed with the installation of Microsoft VSCode? [yes|no]
 
 > no
