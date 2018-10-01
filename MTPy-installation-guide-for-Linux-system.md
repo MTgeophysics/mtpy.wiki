@@ -75,14 +75,14 @@ Obtain the mtpy source code:
 
 - git clone https://github.com/MTgeophysics/mtpy
 
-See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.rst) for more tips.
+See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.rst) for more tips on how to set up mtpy package in your environment.
 
 ### 6) Test the installation
 
 - Start jupyter-notebook in command-line.
-- navigate to run the notebooks/MTPy-Installation-Guide-For-Ubuntu-Linux.ipynb. 
+- Use a browser navigate to run the notebooks/MTPy-Installation-Guide-For-Ubuntu-Linux.ipynb. 
 
-## Oracle VirtualBox to run Linux on Windows or Mac
+### Use VirtualBox to run Guest Linux VM in a Windows (or Mac) Host.
 
 An alternative way to get a Ubuntu Linux system is to use Oracle VirualBox, freely downloadable from https://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html.
 
