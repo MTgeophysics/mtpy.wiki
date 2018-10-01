@@ -29,9 +29,9 @@ Saving to: 'Anaconda2-5.2.0-Linux-x86_64.sh’
 
 - ./Anaconda2-5.2.0-Linux-x86_64.sh
 
-Welcome to Anaconda2 5.2.0
+> Welcome to Anaconda2 5.2.0
 
-In order to continue the installation process, please review the license agreement. Please, press ENTER to continue
+> In order to continue the installation process, please review the license agreement. Please, press ENTER to continue
 
 Accept the license and let it install into default directory location (/home/mtpy/anaconda2). This process will take a couple of minutes to complete. In the end when prompted, enter yes to make the new ananconda python PATH available by appending automatically a line of configuration into your $HOME/.bashrc, with output shown below:
 
@@ -50,20 +50,17 @@ no
 
 After the successful installation of Anaconda Python, open a new terminal and test to make sure your default python interpreter is /home/mtpy/anaconda2/bin/python, not your OS-provided python (/user/bin/python):
 
-### 4) Install additional dependency python packages:
+### 4) Install additional dependency python packages (gdal, pandas, geopandas and netcdf4)
 
-or gdal, pandas, geopandas and netcdf4 data handling:
-
-conda install geopandas -y
-
-conda install netcdf4 -y
+- conda install geopandas -y
+- conda install netcdf4 -y
 
 
 Configure GDAL_DATA properly by appending in $HOME/.bashrc
 
-export GDAL_DATA=/home/mtpy/anaconda2/share/gdal
+- echo 'export GDAL_DATA=/home/mtpy/anaconda2/share/gdal' >> /home/mtpy/.bashrc
 
-(one way to do this is: echo 'export GDAL_DATA=/home/mtpy/anaconda2/share/gdal' >> /home/mtpy/.bashrc)
+- export GDAL_DATA=/home/mtpy/anaconda2/share/gdal
 
 ### 5) Clone and install mtpy package using git
 
