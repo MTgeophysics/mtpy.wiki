@@ -48,21 +48,15 @@ Thank you for installing Anaconda2!
 
 ===========================================================================
 
-Anaconda is partnered with Microsoft! Microsoft VSCode is a streamlined code editor with support for development operations like debugging, task running and version control.
-
-To install Visual Studio Code, you will need:
-
-Administrator Privileges
-Internet connectivity
-Visual Studio Code License: https://code.visualstudio.com/license
 
 Do you wish to proceed with the installation of Microsoft VSCode? [yes|no]
 
 no
 
-After the successful installation of anaconda python, open a new terminal and test to make sure your default python interpreter is /home/mtpy/anaconda2/bin/python, not your OS-provided python (/user/bin/python):
+After the successful installation of Anaconda Python, open a new terminal and test to make sure your default python interpreter is /home/mtpy/anaconda2/bin/python, not your OS-provided python (/user/bin/python):
 
 4) Install additional dependency python packages:
+
 or gdal, pandas, geopandas and netcdf4 data handling:
 
 conda install geopandas -y
@@ -76,7 +70,8 @@ export GDAL_DATA=/home/mtpy/anaconda2/share/gdal
 
 (one way to do this is: echo 'export GDAL_DATA=/home/mtpy/anaconda2/share/gdal' >> /home/mtpy/.bashrc)
 
-5) Clone Install mtpy package using git
+5) Clone and install mtpy package using git
+
 If git command is not installed, do
 
 sudo apt install git
@@ -84,6 +79,8 @@ sudo apt install git
 Obtain the mtpy source code:
 
 git clone https://github.com/MTgeophysics/mtpy
+
+See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.rst) for more tips for developers. 
 
 ## Oracle VirtualBox to run Linux on Windows or Mac
 
