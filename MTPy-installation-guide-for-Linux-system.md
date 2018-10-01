@@ -12,22 +12,22 @@ This wiki page will be focused on Anaconda Python installation for MTPy in Linux
 
 The instruction is tested on Ubuntu Linux Version-18.04, and should be similar in other flavours of Linux systems.
 
-### 1) obtain the installation package by download from https://www.anaconda.com/download/#linux
+### 1) obtain the installation package by [download](https://www.anaconda.com/download/#linux) 
 
 OR
 
-- mtpy@mtpy-VirtualBox$ wget https://repo.anaconda.com/archive/Anaconda2-5.2.0-Linux-x86_64.sh
+- wget https://repo.anaconda.com/archive/Anaconda2-5.2.0-Linux-x86_64.sh
 
 Saving to: 'Anaconda2-5.2.0-Linux-x86_64.sh’
 
-Anaconda2-5.2.0-Linux-x86_64.sh 100%[=============================================>] 603.38M 209KB/s in 53m 32s
+### 2) Change permission to run
 
-### 2) chmod 755 Anaconda2-5.2.0-Linux-x86_64.sh¶
+- chmod 755 Anaconda2-5.2.0-Linux-x86_64.sh¶
 
-### 3) installation on command-line
-mtpy@mtpy-VirtualBox$ chmod u+x Anaconda2-5.2.0-Linux-x86_64.sh
+### 3) Run the installation script on command-line
 
-mtpy@mtpy-VirtualBox$ ./Anaconda2-5.2.0-Linux-x86_64.sh
+
+- ./Anaconda2-5.2.0-Linux-x86_64.sh
 
 Welcome to Anaconda2 5.2.0
 
