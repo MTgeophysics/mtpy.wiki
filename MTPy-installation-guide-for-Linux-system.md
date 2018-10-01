@@ -52,6 +52,7 @@ OR
 > Thank you for installing Anaconda2!
 
 > ========================================
+
 > Do you wish to proceed with the installation of Microsoft VSCode? [yes|no]
 
 > no
@@ -75,9 +76,7 @@ Configure GDAL_DATA properly by appending in $HOME/.bashrc
 
 ### 5) Clone and install mtpy package using git
 
-If git command is not installed, do
-
-- sudo apt install git
+If git command is not installed, do sudo apt install git.
 
 Obtain the mtpy source code:
 
