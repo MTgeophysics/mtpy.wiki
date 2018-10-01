@@ -6,9 +6,9 @@ However, we recommend use Anaconda Python distribution because of its many featu
 This wiki page will be focused on Anaconda Python installation for MTPy in Linux.
 (If you use Windows PC,  please see the [installation guide for Windows](https://github.com/MTgeophysics/mtpy/wiki/MTPy-installation-guide-on-Windows-PC). 
 
-## [Option] Use VirtualBox to run Guest Linux VM in a Windows (or Mac) Host.
+## Use VirtualBox to run Linux VM in a Windows (or Mac) Host.
 
-A convenient way to get a Ubuntu Linux system is to use Oracle VirualBox, freely downloadable from https://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html.
+A convenient option to get a Ubuntu Linux system is to use Oracle VirualBox, freely downloadable from https://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html.
 
 After install VirtualBox,the user can create a virtual guest OS such as Ubuntu-18.04.
 
@@ -17,7 +17,7 @@ Note: In the workshop, we plan to provide an Oracle Virtual Appliance (Ubuntu180
 ## How to install Anaconda Python on Linux
 
 
-The instruction is tested on Ubuntu Linux Version-18.04, and should be similar in other flavours of Linux systems.(As mentioned already, no admin privilege is required)
+The instruction is tested on Ubuntu Linux Version-18.04, and should be similar in other flavours of Linux systems. (As mentioned above, no admin privilege is required)
 
 
 ### 1) obtain the installation package by [download](https://www.anaconda.com/download/#linux) 
