@@ -12,22 +12,19 @@ This wiki page will be focused on Anaconda Python installation for MTPy in Linux
 
 The instruction is tested on Ubuntu Linux Version-18.04, and should be similar in other flavours of Linux systems.
 
-
-
-1) obtain the installation package by download
-from https://www.anaconda.com/download/#linux
+### 1) obtain the installation package by download from https://www.anaconda.com/download/#linux
 
 OR
 
-mtpy@mtpy-VirtualBox$ wget https://repo.anaconda.com/archive/Anaconda2-5.2.0-Linux-x86_64.sh
+- mtpy@mtpy-VirtualBox$ wget https://repo.anaconda.com/archive/Anaconda2-5.2.0-Linux-x86_64.sh
 
 Saving to: 'Anaconda2-5.2.0-Linux-x86_64.sh’
 
 Anaconda2-5.2.0-Linux-x86_64.sh 100%[=============================================>] 603.38M 209KB/s in 53m 32s
 
-2) chmod 755 Anaconda2-5.2.0-Linux-x86_64.sh¶
+### 2) chmod 755 Anaconda2-5.2.0-Linux-x86_64.sh¶
 
-3) installation on command-line
+### 3) installation on command-line
 mtpy@mtpy-VirtualBox$ chmod u+x Anaconda2-5.2.0-Linux-x86_64.sh
 
 mtpy@mtpy-VirtualBox$ ./Anaconda2-5.2.0-Linux-x86_64.sh
@@ -47,15 +44,13 @@ For this change to become active, you have to open a new terminal.
 Thank you for installing Anaconda2!
 
 ===========================================================================
-
-
 Do you wish to proceed with the installation of Microsoft VSCode? [yes|no]
 
 no
 
 After the successful installation of Anaconda Python, open a new terminal and test to make sure your default python interpreter is /home/mtpy/anaconda2/bin/python, not your OS-provided python (/user/bin/python):
 
-4) Install additional dependency python packages:
+### 4) Install additional dependency python packages:
 
 or gdal, pandas, geopandas and netcdf4 data handling:
 
@@ -70,17 +65,19 @@ export GDAL_DATA=/home/mtpy/anaconda2/share/gdal
 
 (one way to do this is: echo 'export GDAL_DATA=/home/mtpy/anaconda2/share/gdal' >> /home/mtpy/.bashrc)
 
-5) Clone and install mtpy package using git
+### 5) Clone and install mtpy package using git
 
 If git command is not installed, do
 
-sudo apt install git
+- sudo apt install git
 
 Obtain the mtpy source code:
 
-git clone https://github.com/MTgeophysics/mtpy
+- git clone https://github.com/MTgeophysics/mtpy
 
-See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.rst) for more tips for developers. 
+See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.rst) for more tips.
+
+### start jupyter-notebook and test run this  
 
 ## Oracle VirtualBox to run Linux on Windows or Mac
 
