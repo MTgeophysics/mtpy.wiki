@@ -1,9 +1,10 @@
 ## Introduction
 
 MTPy package can be run in any Python2.7 as long as the required dependency packages are installed. 
-However, we recommend use Anaconda Python distribution because of its many features including strong scientific flavor and free availability, in addition to no admin privilege is required to install the software.
+However, we recommend use Anaconda Python distribution because of its many features including strong scientific flavor and free availability. No admin privilege is required to install the Anaconda Python software packages.
 
-This user-guide will be focused on the installation of Anaconda Python for MTPy. 
+This wiki page will be focused on Anaconda Python installation for MTPy in Linux.
+(If you use Windows PC,  please see the [installation guide for Windows](https://github.com/MTgeophysics/mtpy/wiki/MTPy-installation-guide-on-Windows-PC). 
 
 ## How to install Anaconda Python on Linux
 
