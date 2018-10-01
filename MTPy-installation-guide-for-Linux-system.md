@@ -77,7 +77,10 @@ Obtain the mtpy source code:
 
 See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.rst) for more tips.
 
-### start jupyter-notebook and test run this  
+### 6) Test the installation
+
+- Start jupyter-notebook in command-line.
+- navigate to run the notebooks/MTPy-Installation-Guide-For-Ubuntu-Linux.ipynb. 
 
 ## Oracle VirtualBox to run Linux on Windows or Mac
 
@@ -85,4 +88,4 @@ An alternative way to get a Ubuntu Linux system is to use Oracle VirualBox, free
 
 After install VirtualBox,the user can create a virtual guest OS such as Ubuntu-18.04.
 
-Note: In the workshop, we plan to provide an Oracle Virtual Appliance (Ubuntu1804-mtpy.ova),which is a file of 4GB in size, and can be directly imported into your VirtualBox.  It contains all materials and installation required for Workshop, so that you will be able to run the Workshop material without installing anything else.
+Note: In the workshop, we plan to provide an Oracle Virtual Appliance (Ubuntu1804-mtpy.ova) file, which is about 5GB, and can be directly imported into your VirtualBox.  It contains all materials and installation required for Workshop, so that you will be able to run the Workshop material without installing anything else.
