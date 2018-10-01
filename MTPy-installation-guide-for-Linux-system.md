@@ -18,7 +18,7 @@ OR
 
 - wget https://repo.anaconda.com/archive/Anaconda2-5.2.0-Linux-x86_64.sh
 
-Saving to: 'Anaconda2-5.2.0-Linux-x86_64.sh’
+> Saving to: 'Anaconda2-5.2.0-Linux-x86_64.sh’
 
 ### 2) Change permission to run
 
@@ -33,22 +33,25 @@ Saving to: 'Anaconda2-5.2.0-Linux-x86_64.sh’
 
 > In order to continue the installation process, please review the license agreement. Please, press ENTER to continue
 
-Accept the license and let it install into default directory location (/home/mtpy/anaconda2). This process will take a couple of minutes to complete. In the end when prompted, enter yes to make the new ananconda python PATH available by appending automatically a line of configuration into your $HOME/.bashrc, with output shown below:
+> Accept the license and let it install into default directory location (/home/mtpy/anaconda2). This process will take a couple of minutes to complete. In the end when prompted, enter yes to make the new ananconda python PATH available by appending automatically a line of configuration into your $HOME/.bashrc, with output shown below:
 
-[no] > yes
+> [no] > yes
 
-Appending source /home/mtpy/anaconda2/bin/activate to /home/mtpy/.bashrc A backup will be made to: /home/mtpy/.bashrc-anaconda2.bak
+> Appending source /home/mtpy/anaconda2/bin/activate to /home/mtpy/.bashrc A backup will be made to: /home/mtpy/.bashrc-anaconda2.bak
 
-For this change to become active, you have to open a new terminal.
+> For this change to become active, you have to open a new terminal.
 
-Thank you for installing Anaconda2!
+> Thank you for installing Anaconda2!
 
-===========================================================================
-Do you wish to proceed with the installation of Microsoft VSCode? [yes|no]
+> ===========================================================================
+> Do you wish to proceed with the installation of Microsoft VSCode? [yes|no]
 
-no
+> no
 
 After the successful installation of Anaconda Python, open a new terminal and test to make sure your default python interpreter is /home/mtpy/anaconda2/bin/python, not your OS-provided python (/user/bin/python):
+
+- which python
+- which jupyter-notebook
 
 ### 4) Install additional dependency python packages (gdal, pandas, geopandas and netcdf4)
 
