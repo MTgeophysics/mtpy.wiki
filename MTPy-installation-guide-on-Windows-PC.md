@@ -80,10 +80,12 @@ append the following lines to your bash.bashrc file
 > export GDAL_DATA=$PACK_ROOT/anaconda2/Library/share/gdal
 
 > export PROJ_LIB=$PACK_ROOT/anaconda2/Library/share/  
-- (Enable the last line (export PROJ_LIB=$PACK_ROOT/anaconda2/Library/share/) only if epsg file not exists error. 
+- (Enable the above line (export PROJ_LIB=$PACK_ROOT/anaconda2/Library/share/) only if epsg file not exists error. 
 This dir should contain the epsg file since the anaconda python version 2.7.15)
 
-> eval "cd $PACK_ROOT/mtpy"
+> export MTPY_ROOT=$PACK_ROOT/mtpy
+
+> eval "cd $MTPY_ROOT"
 
 
 
