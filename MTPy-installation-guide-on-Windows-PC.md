@@ -18,7 +18,7 @@ All you need is enough free disk space, at least 5 GB.
 
 ## Preparation
 1.  create a directory/folder named mtpywin on C-drive
-1.  download anaconda2 python from continuum website: https://www.anaconda.com/download/
+1.  download anaconda2 (Python 2.7) from continuum website: https://www.anaconda.com/download/
 1.  download git-bash installer from: https://gitforwindows.org/  or  https://git-scm.com/downloads 
 
 
