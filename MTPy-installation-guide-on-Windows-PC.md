@@ -95,10 +95,7 @@ cp doc/config/matplotlibrc  /c/mtpywin/anaconda2/etc/
 
 ## Testing the installation
 
-#### Testing git bash:  
-
-click the executable c:/mtpywin/Git/git-bash.exe   
-(Alternatively click its desktop shortcut if created.)
+click the executable c:/mtpywin/Git/git-bash.exe (Alternatively click its desktop shortcut if created.)
 
 Enter the following commands
 
