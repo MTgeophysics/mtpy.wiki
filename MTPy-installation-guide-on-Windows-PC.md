@@ -93,14 +93,16 @@ bin/install_required_packages.bash
 
 cp doc/config/matplotlibrc  /c/mtpywin/anaconda2/etc/
 
-### Testing the installation
+## Testing the installation
 
-### Testing git bash:  
+#### Testing git bash:  
 
 click the executable c:/mtpywin/Git/git-bash.exe   
 (Alternatively click its desktop shortcut if created.)
 
-enter command
+Enter the following commands
+
+python -V
 
 git --version
 
@@ -111,5 +113,6 @@ Optionally, you can now configure you git bash terminal's look-and-feel through 
 
 ![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-terminal-example1.png)
 
+Finally run the following script in the mtpy directory:
 
 bin/check_mtpy_env.bash
