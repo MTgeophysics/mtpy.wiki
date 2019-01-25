@@ -33,21 +33,6 @@ run the Git installer to go through the installation process, use mostly default
 
 ![git bash setup 1](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-setup3.png)
 
-### Testing git bash:  
-
-click the executable c:/mtpywin/Git/git-bash.exe   
-(Alternatively click its desktop shortcut if created.)
-
-enter command
-
-git --version
-
-This should show what you installed.
-do not be confused with older versions that might have been installed before.
-
-Optionally, you can now configure you git bash terminal's look-and-feel through the manual option. See the example terminal look and feel below:
-
-![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-terminal-example1.png)
 
 ## Install anaconda python
 
@@ -109,5 +94,22 @@ bin/install_required_packages.bash
 cp doc/config/matplotlibrc  /c/mtpywin/anaconda2/etc/
 
 ### Testing the installation
+
+### Testing git bash:  
+
+click the executable c:/mtpywin/Git/git-bash.exe   
+(Alternatively click its desktop shortcut if created.)
+
+enter command
+
+git --version
+
+This should show what you installed.
+do not be confused with older versions that might have been installed before.
+
+Optionally, you can now configure you git bash terminal's look-and-feel through the manual option. See the example terminal look and feel below:
+
+![git bash option](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/git-bash-terminal-example1.png)
+
 
 bin/check_mtpy_env.bash
