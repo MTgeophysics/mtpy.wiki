@@ -3,13 +3,13 @@
 MTPy package can be run in any Python2.7 as long as the required dependency packages are installed. 
 However, we recommend use Anaconda Python distribution because of its many features including strong scientific flavor and free availability. No admin privilege is required to install the Anaconda Python software packages.
 
-This wiki page will be focused on Anaconda Python installation for MTPy in Linux.
+This wiki page will be focused on Anaconda Python installation for MTPy in Linux. This guide can also be used for Mac OS.
+
 If you use Windows PC,  please see the [installation guide for Windows](https://github.com/MTgeophysics/mtpy/wiki/MTPy-installation-guide-on-Windows-PC). 
 
 ## Use VirtualBox to run Linux VM in a Windows (or Mac) Host.
 
 A convenient option to get a Linux system is to use Oracle VirualBox, which is free downloadable from [here](https://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html).
-
 After installing VirtualBox, the user can create a virtual guest OS such as Ubuntu-18.04.
 
 (Note: In user training workshops, an Oracle Virtual Appliance (Ubuntu1804-mtpy.ova) file would be provided, which is about 5GB and can be directly imported into your VirtualBox.  It contains all materials required for the Workshop, so that you will be able to run the Workshop exercises without the need of installation process.)
