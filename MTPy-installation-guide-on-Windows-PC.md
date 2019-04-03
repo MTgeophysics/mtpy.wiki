@@ -5,11 +5,11 @@ The purpose of this doc is to provide a guidance to install MTPy software enviro
 MTPy package can run in any Python2.7 as a long as suitable dependency packages are installed.
 However, we recommend the following:
 * use anaconda Python2 distribution, which is freely available.  
-* use git-bash for Windows PC, as it is very much like Linux bash, and much easier to use than windows command.
-* install all necessary software into one directory, let's called it C:/mtpywin,
+* use git-bash for Windows PC, as it is very similar to Linux bash, and much easier to use than Windows command.
+* install all necessary software into one directory, let's say, C:/mtpywin,
 so that it would NOT interfere with other software installations on your PC.
 
- A standard user can install these software packages. No administration privilege is required.
+No administration privilege is required. A standard user can install these software packages.
 
 It is advised that the software be installed in C-drive for IO performance, 
 even though you can choose to install into an external drive, such as USB.
@@ -63,10 +63,6 @@ append the following lines to your bash.bashrc file
 > export PYTHONPATH=$PACK_ROOT/mtpy
 
 > export GDAL_DATA=$PACK_ROOT/anaconda2/Library/share/gdal
-
-> export PROJ_LIB=$PACK_ROOT/anaconda2/Library/share/  
-- (Enable the above line (export PROJ_LIB=$PACK_ROOT/anaconda2/Library/share/) only if epsg file not exists error. 
-This dir should contain the epsg file since the anaconda python version 2.7.15)
 
 > export MTPY_ROOT=$PACK_ROOT/mtpy
 
