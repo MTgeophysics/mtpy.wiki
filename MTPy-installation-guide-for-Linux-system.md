@@ -12,7 +12,7 @@ A convenient option to get a Linux system is to use Oracle VirualBox, which is f
 
 After installing VirtualBox, the user can create a virtual guest OS such as Ubuntu-18.04.
 
-Note: In the workshop, we plan to provide an Oracle Virtual Appliance (Ubuntu1804-mtpy.ova) file, which is about 5GB, and can be directly imported into your VirtualBox.  It contains all materials required for the Workshop, so that you will be able to run the Workshop exercises without installing anything else.
+(Note: In user training workshops, an Oracle Virtual Appliance (Ubuntu1804-mtpy.ova) file would be provided, which is about 5GB and can be directly imported into your VirtualBox.  It contains all materials required for the Workshop, so that you will be able to run the Workshop exercises without the need of installation process.)
 
 ## How to install Anaconda Python on Linux
 
@@ -90,4 +90,4 @@ See the [README page](https://github.com/MTgeophysics/mtpy/blob/develop/README.r
 To test the installation, you simply need to start jupyter-notebook in command-line.
 - jupyter-notebook
 
-Open a browser to navigate to run the notebooks/MTPy-Installation-Guide-For-Ubuntu-Linux.ipynb. 
+Open a browser to navigate to run the examples/notebooks/MTPy-Installation-Guide-For-Ubuntu-Linux.ipynb. 
