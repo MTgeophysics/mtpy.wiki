@@ -1,6 +1,6 @@
 Welcome to the MTPy wiki!
 
-## User Guides
+## MTPy Installation Guides
 
 - [Installation Guide for Windows Users](https://github.com/MTgeophysics/mtpy/wiki/MTPy-installation-guide-on-Windows-PC)
 
