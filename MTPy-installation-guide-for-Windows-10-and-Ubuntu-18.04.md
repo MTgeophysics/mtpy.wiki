@@ -2,7 +2,7 @@
 
 ## Windows
 
-This guide will explain how to install MTPY on a Windows system using Anaconda and Python 3.7.
+This guide will explain how to install MTPY on a Windows 10 system using Anaconda and Python 3.7.
 
 * Install Anaconda Python 3.7 from https://www.anaconda.com/distribution/
 
