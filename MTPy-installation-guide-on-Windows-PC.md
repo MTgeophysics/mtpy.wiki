@@ -44,7 +44,7 @@ mtpy can be installed from PyPi using pip, or the latest development version can
 
 * In the same terminal where you installed obspy, run the command `pip install mtpy`
 
-## GitHub install
+### GitHub install
 
 This can be completed in the Anaconda terminal, or your preferred Windows git client (e.g. git bash)
 * Change directory to the location where you want the mtpy code to be cloned to
@@ -63,11 +63,11 @@ Now that mtpy has been installed into your environment, you can launch applicati
 * In the **Applications on** drop down menu, select your created environment
 * Install and launch your desired software
 
-![](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/updated_install/4_install_desired_app.PNG)
+![](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/updated_install/4_install_desired_app.png)
 
 For example, you can run mtpy in Spyder through Anaconda Navigator:
 
-![](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/updated_install/5_success_with_spyder.PNG)
+![](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/updated_install/5_success_with_spyder.png)
 
 *Note: if you have previously used mtpy with Windows, you may be used to putting `os.chdir('/path/to/mtpy')` in your scripts. Now that mtpy is installed as a package in your environment, you no longer need to do this. So long as you launch your application using the created environment, you can `import mtpy` like any other package without changing directory.*
 
