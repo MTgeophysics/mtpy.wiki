@@ -31,10 +31,10 @@ This guide will explain how to install MTPY on a Windows system using Anaconda a
 
 * For the next step, click the arrow next to your environment name select **Open Terminal**
 
-![](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/updated_install/3_open_terminal.PNG)
+![](https://github.com/MTgeophysics/mtpy/blob/develop/docs/images/updated_install/3_open_terminal.png)
 
 * You are now in a command prompt with your created Python environment active
-* Run the command *pip install obspy*
+* Run the command `pip install obspy`
 
 ## Installing mtpy
 
@@ -42,17 +42,17 @@ mtpy can be installed from PyPi using pip, or the latest development version can
 
 ### PyPi install
 
-* In the same terminal where you installed obspy, run the command *pip install mtpy*
+* In the same terminal where you installed obspy, run the command `pip install mtpy`
 
 ## GitHub install
 
 This can be completed in the Anaconda terminal, or your preferred Windows git client (e.g. git bash)
 * Change directory to the location where you want the mtpy code to be cloned to
-  * The Anaconda terminal is a Windows command prompt, so type *DRIVE_LETTER:* to change to the appropriate drive and
-    *cd path\to\directory* to change directories.
-* Run the command *git clone https://www.github.com/MTgeophysics/mtpy*
-* Once cloned, move into the cloned mtpy directory with *cd mtpy*
-* Run the command *pip install .*
+  * The Anaconda terminal is a Windows command prompt, so type `DRIVE_LETTER:` to change to the appropriate drive and
+    `cd path\to\directory` to change directories.
+* Run the command `git clone https://www.github.com/MTgeophysics/mtpy`
+* Once cloned, move into the cloned mtpy directory with `cd mtpy`
+* Run the command `pip install .`
   * This command installs the mtpy code as a package in your created Python environment
 
 ## Run mtpy in desired app
