@@ -85,7 +85,7 @@ If you are comfortable using a terminal, the installation can also be completed 
   * `pip install obspy`
 * Install mtpy via PyPi or GitHub using the instructions in the GUI section
 
-## Updating mtpy
+### Updating mtpy
 
 ### PyPi
 * Open an Anaconda Prompt in your mtpy environment
