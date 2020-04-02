@@ -175,17 +175,7 @@ You can choose to install Python 3.7 from source, or follow these instructions t
 
 #### Install mtpy
 
-##### PyPi install
-
-* Run the command `pip install mtpy`
-
-##### GitHub install
-
-* Change directory to the location where you want the mtpy code to be cloned to
-* Run the command `git clone https://www.github.com/MTgeophysics/mtpy`
-* Once cloned, move into the cloned mtpy directory with `cd mtpy`
-* Run the command `pip install .`
-  * This command installs the mtpy code as a package in your created Python environment
+Follow the **Using Anaconda in the terminal** mtpy install instructions above.
 
 #### Updating mtpy
 
