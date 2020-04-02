@@ -87,11 +87,11 @@ If you are comfortable using a terminal, the installation can also be completed 
 
 ### Updating mtpy
 
-### PyPi
+#### PyPi
 * Open an Anaconda Prompt in your mtpy environment
 * Run the command `pip install -U mtpy`
 
-### GitHub
+#### GitHub
 * Open an Anaconda Prompt in your mtpy environment (or your preferred git client, but ensure your mtpy environment
   is active).
 * Change directory to the **mtpy** directory containing the mtpy code
