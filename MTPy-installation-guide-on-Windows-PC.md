@@ -110,7 +110,7 @@ mtpy can be installed on Linux with or without Anaconda. If you're unsure, it's 
 
 ### Using Anaconda GUI
 
-If you use a GUI with your Linux OS, then download Anaconda for your OS (https://www.anaconda.com/distribution/) and follow the **Anaconda GUI** instructions above.
+If you use a GUI desktop environment with your Linux OS, then you can download Anaconda for your OS (https://www.anaconda.com/distribution/) and follow the **Anaconda GUI** instructions above.
 
 ### Using Anaconda in the terminal
 
