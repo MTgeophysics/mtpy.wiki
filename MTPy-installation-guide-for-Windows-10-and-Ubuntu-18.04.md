@@ -40,7 +40,7 @@ This guide will explain how to install MTPY on a Windows 10 system using Anacond
 
 #### Installing mtpy
 
-##### GitHub install (This will get you the latest development code)
+##### GitHub install
 
 This can be completed in the Anaconda terminal, or your preferred Windows git client (e.g. git bash)
 * Change directory to the location where you want the mtpy code to be cloned to
@@ -50,11 +50,6 @@ This can be completed in the Anaconda terminal, or your preferred Windows git cl
 * Once cloned, move into the cloned mtpy directory with `cd mtpy`
 * Run the command `pip install .`
   * This command installs the mtpy code as a package in your created Python environment
-
-
-##### PyPi install (Less preferred option at this point of time, as it will not get the latest version in development)
-
-* In the same terminal where you installed obspy, run the command `pip install mtpy`
 
 #### Run mtpy in desired app
 
@@ -82,13 +77,9 @@ If you are comfortable using a terminal, the installation can also be completed 
 * Install required packages:
   * `conda install gdal libgdal geopandas netcdf4 pyyaml`
   * `pip install obspy`
-* Install mtpy via PyPi or GitHub using the instructions in the GUI section
+* Install mtpy using the instructions in the GUI section
 
 ### Updating mtpy
-
-#### PyPi
-* Open an Anaconda Prompt in your mtpy environment
-* Run the command `pip install -U mtpy`
 
 #### GitHub
 * Open an Anaconda Prompt in your mtpy environment (or your preferred git client, but ensure your mtpy environment
@@ -126,10 +117,6 @@ If you are running Ubuntu server or prefer to use the terminal, follow these ins
   * `pip install obspy`
 
 #### Install mtpy
-
-##### PyPi install
-
-* Run the command `pip install mtpy`
 
 ##### GitHub install
 
