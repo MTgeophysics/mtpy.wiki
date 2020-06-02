@@ -92,6 +92,10 @@ If you are comfortable using a terminal, the installation can also be completed 
 * Reinstall mtpy by running the command `pip install .`
   * Tip: if you are frequently pulling code changes, or making your own changes to mtpy, then install with `pip install -e .`. The `-e` tells pip to install in *editable* mode, so changes will automatically be incorporated into the package without having to reinstall after every change.
 
+### Use MTPy
+
+You can now run MTPy workflows as described in the [user guide.](https://github.com/MTgeophysics/mtpy/blob/develop/docs/MTPy%20User%20Guide.pdf)
+
 ## Linux
 
 These instructions have been tested with Ubuntu 18.04. If you are using a different distribution, the name of your package manager may be different as well as available package versions. 
@@ -166,3 +170,7 @@ Follow the **Using Anaconda in the terminal** mtpy install instructions above.
 #### Updating mtpy
 
 Follow the **Updating mtpy** instructions in the Windows section above. You can use an Anaconda Prompt if you are running Anaconda Navigator, or substitute its use with your Linux terminal (ensure your mtpy environment is active!).
+
+### Use MTPy
+
+You can now run MTPy workflows as described in the [user guide.](https://github.com/MTgeophysics/mtpy/blob/develop/docs/MTPy%20User%20Guide.pdf)
