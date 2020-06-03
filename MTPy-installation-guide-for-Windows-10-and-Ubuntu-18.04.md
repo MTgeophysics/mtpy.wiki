@@ -1,8 +1,16 @@
 # Installation (02-04-2020)
 
+## Note about PyPi Installation
+
+MTPy has a [PyPi release](https://pypi.org/project/mtpy/). In the installation guide below, it's possible to substitute cloning the repository with installing from PyPi using:
+
+* `pip install mtpy`
+
+At the current time **this is not recommended** as the PyPi release is outdated. It is recommended to install from the repository to get the latest development code.
+
 ## Windows
 
-This guide will explain how to install MTPY on a Windows 10 system using Anaconda and Python 3.7.
+This guide will explain how to install MTPy on a Windows 10 system using Anaconda and Python 3.7.
 
 * Install Anaconda Python 3.7 from https://www.anaconda.com/distribution/
 
