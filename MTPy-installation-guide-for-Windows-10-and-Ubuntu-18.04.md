@@ -2,7 +2,7 @@
 
 ## Note about PyPi Installation
 
-MTPy has a [PyPi release](https://pypi.org/project/mtpy/). In the installation guide below, it's possible to substitute cloning the repository with installing from PyPi using:
+MTPy has a [PyPi release](https://pypi.org/project/mtpy/). In the installation guide below, it's possible to substitute installing from the repository with installing from PyPi using:
 
 * `pip install mtpy`
 
