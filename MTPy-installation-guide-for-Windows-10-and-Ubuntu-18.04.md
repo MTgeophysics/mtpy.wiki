@@ -46,6 +46,7 @@ This guide will explain how to install MTPy on a Windows 10 system using Anacond
 * You are now in a command prompt with your created Python environment active
 * Run the command `pip install obspy`
 
+
 #### Installing mtpy
 
 ##### GitHub install
@@ -56,8 +57,6 @@ This can be completed in the Anaconda terminal, or your preferred Windows git cl
     `cd path\to\directory` to change directories.
 * Run the command `git clone https://www.github.com/MTgeophysics/mtpy`
 * Once cloned, move into the cloned mtpy directory with `cd mtpy`
-* Run the command `pip install .`
-  * This command installs the mtpy code as a package in your created Python environment
 
 #### Run mtpy in desired app
 
