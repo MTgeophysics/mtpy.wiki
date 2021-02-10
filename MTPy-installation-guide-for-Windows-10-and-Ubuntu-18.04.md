@@ -14,6 +14,20 @@ This guide will explain how to install MTPy on a Windows 10 system using Anacond
 
 * Install Anaconda Python 3.7 from https://www.anaconda.com/distribution/
 
+
+### Using Anaconda Prompt
+
+If you are comfortable using a terminal, the installation can be completed using an Anaconda Prompt.
+
+* Open Anaconda Prompt
+* Create a new environment using `conda create --name mtpy`
+* Activate the environment using `conda activate mtpy`
+* Install required packages:
+  * `conda install gdal libgdal geopandas netcdf4 pyyaml`
+  * `pip install obspy`
+* Install mtpy using the instructions in the GUI section
+
+
 ### Using Anaconda GUI
 
 #### Creating a new environment
@@ -49,8 +63,6 @@ This guide will explain how to install MTPy on a Windows 10 system using Anacond
 
 #### Installing mtpy
 
-##### GitHub install
-
 This can be completed in the Anaconda terminal, or your preferred Windows git client (e.g. git bash)
 * Change directory to the location where you want the mtpy code to be cloned to
   * The Anaconda terminal is a Windows command prompt, so type `DRIVE_LETTER:` to change to the appropriate drive and
@@ -74,17 +86,7 @@ For example, you can run mtpy in Spyder through Anaconda Navigator:
 
 *Note: if you have previously used mtpy with Windows, you may be used to putting `os.chdir('/path/to/mtpy')` in your scripts. Now that mtpy is installed as a package in your environment, you no longer need to do this. So long as you launch your application using the created environment, you can `import mtpy` like any other package without changing directory.*
 
-### Using Anaconda Prompt
 
-If you are comfortable using a terminal, the installation can also be completed without using a GUI.
-
-* Open Anaconda Prompt
-* Create a new environment using `conda create --name mtpy`
-* Activate the environment using `conda activate mtpy`
-* Install required packages:
-  * `conda install gdal libgdal geopandas netcdf4 pyyaml`
-  * `pip install obspy`
-* Install mtpy using the instructions in the GUI section
 
 ### Updating mtpy
 
