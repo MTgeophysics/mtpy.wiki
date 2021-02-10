@@ -72,7 +72,7 @@ This can be completed in the Anaconda terminal, or your preferred Windows git cl
 * Run the command `git clone https://www.github.com/MTgeophysics/mtpy`
 * Once cloned, move into the cloned mtpy directory with `cd mtpy`
 
-#### Run mtpy in desired app
+### Run mtpy in desired app
 
 Now that mtpy has been installed into your environment, you can launch applications from Anaconda Navigator from within this environment and they will have access to mtpy.
 
