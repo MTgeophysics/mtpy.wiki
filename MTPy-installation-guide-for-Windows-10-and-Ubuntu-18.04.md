@@ -30,6 +30,8 @@ If you are comfortable using a terminal, the installation can be completed using
 
 ### Using Anaconda GUI
 
+Alternatively, the installation of required packages can be completed using the Anaconda GUI.
+
 #### Creating a new environment
 
 * After installing Anaconda, open the Anaconda Navigator app
